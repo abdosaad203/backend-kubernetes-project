@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: posts-app
+data:
+  MONGO_URI: "mongodb://mongodb-headless.posts-app.svc.cluster.local:27017/posts?replicaSet=rs0"
+  PORT: "5000"

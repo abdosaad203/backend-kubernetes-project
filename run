@@ -1,0 +1,1 @@
+chmod +x /home/ahmed/task/scripts/load-test.sh && cd /home/ahmed/task && npm install 2>&1
